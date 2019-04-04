@@ -1,4 +1,6 @@
 # 部署Aeternity节点并同步区块数据
+虽然用官方或者其他公共节点，也可以进行转账等操作，但对资金操作安全要求较高的话，还是建议专业用户自建一个aeternity全节点。在[官方文档](https://github.com/aeternity/aeternity/blob/master/docs/installation.md)中提到了全节点的安装流程；这里以适合服务器的Ubuntu18.04为例，整理全节点安装流程。
+
 # 钱包（充值地址）的批量生成与维护
 # 主网币转账操作
 ## 转账的基本流程
