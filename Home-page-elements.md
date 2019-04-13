@@ -5,6 +5,8 @@
 * market cap
 * difficulty
 * hashrate
+* block reward
+* total coins
 
 # details
 * transactions
@@ -15,6 +17,10 @@
 * oracles
 * smart contracts
 * state channels
+* txs in last 24hrs/max tps in total
+* nodes online
+* aepps
+
 
 # service
 * api
