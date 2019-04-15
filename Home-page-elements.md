@@ -21,6 +21,7 @@
 * state channels
 * txs in last 24hrs/max tps in total
 * transaction fee
+* total accounts
 * nodes online
 * aepps
 
