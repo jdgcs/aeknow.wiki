@@ -13,6 +13,7 @@
 # details
 * transactions
 * blocks
+* news
 
 # other stats
 * aens
