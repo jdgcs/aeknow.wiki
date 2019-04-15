@@ -1,3 +1,5 @@
+# Top news
+# Top search box
 # Top area stats
 * price(usdt & btc)
 * latestblock( height and time)
