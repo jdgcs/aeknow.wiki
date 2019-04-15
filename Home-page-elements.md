@@ -20,6 +20,7 @@
 * smart contracts
 * state channels
 * txs in last 24hrs/max tps in total
+* transaction fee
 * nodes online
 * aepps
 
