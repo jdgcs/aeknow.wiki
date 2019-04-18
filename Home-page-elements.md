@@ -2,13 +2,14 @@
 # Top search box
 # Top area stats
 * price(usdt & btc)
-* latestblock( height and time)
+* latestblock( height and time) & block reward
 * transactions
+
 * market cap
-* difficulty
-* hashrate
-* block reward
+* hashrate & difficulty 
 * total coins
+
+
 
 # details
 * transactions
